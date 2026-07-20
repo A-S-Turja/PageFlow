@@ -121,7 +121,7 @@ $type_counts = $db->query("SELECT type, COUNT(*) as cnt FROM books GROUP BY type
 <?php endif; ?>
 
 <section class="pf-section">
-    <div class="panel" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.5rem;align-items:center;background:linear-gradient(135deg,#ffffff,#effaf7)!important;">
+    <div class="panel pf-home-cta">
         <div>
             <p class="pf-eyebrow">More than a catalogue</p>
             <h2 style="margin:.25rem 0 .5rem;">Keep every part of your reading life in flow.</h2>

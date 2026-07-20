@@ -539,6 +539,18 @@ body.pageflow-app .empty { padding: 2rem; border: 1px dashed #cbd5e1; border-rad
 .pf-stat-card:hover { border-color: #b8aa90; transform: translateY(-3px); box-shadow: var(--pf-shadow-md); }
 .pf-stat-value { font-size: clamp(1.7rem, 3vw, 2.35rem); font-weight: 850; letter-spacing: -.04em; }
 .pf-stat-label { color: var(--pf-muted); font-size: .8rem; font-weight: 700; }
+.pf-home-cta {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  gap: 1.5rem;
+  align-items: center;
+  border-color: #d9d2c2 !important;
+  background:
+    radial-gradient(circle at 88% 20%,rgba(199,132,71,.12),transparent 13rem),
+    linear-gradient(135deg,#fffdf7,#edf6ef) !important;
+}
+.pf-home-cta h2 { color: #20372f !important; font-family: Georgia,"Times New Roman",serif; }
+.pf-home-cta .pf-button { white-space: nowrap; }
 .pf-chip-grid { display: flex; flex-wrap: wrap; gap: .6rem; }
 .pf-category-chip { display: inline-flex; gap: .45rem; align-items: center; padding: .64rem .85rem; border: 1px solid var(--pf-line); border-radius: var(--pf-radius-pill); background: #fff; color: var(--pf-ink) !important; text-decoration: none; font-size: .88rem; }
 .pf-category-chip strong { color: var(--pf-primary-strong); }
@@ -991,3 +1003,123 @@ body.pageflow-app .notice-box {
 .pageflow-route-profile-update .panel h2 { color: var(--pf-ink) !important; }
 .pageflow-route-profile .rating { color: var(--pf-primary-strong) !important; }
 body.pageflow-app .brand { color: var(--pf-ink) !important; }
+
+/* Route-specific dark surfaces. Kept last so legacy embedded styles cannot
+   reintroduce light cards after the shared theme has been applied. */
+[data-theme="dark"] .pageflow-route-books .pf-catalogue-hero {
+  border-color: #405b62;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(112,132,228,.2), transparent 15rem),
+    linear-gradient(125deg,#172924,#202844) !important;
+}
+[data-theme="dark"] .pageflow-route-authors .pf-catalogue-hero {
+  border-color: #5e4d67;
+  background:
+    radial-gradient(circle at 88% 18%, rgba(193,116,161,.18), transparent 15rem),
+    linear-gradient(125deg,#241d2a,#202943) !important;
+}
+[data-theme="dark"] .pf-catalogue-hero h1,
+[data-theme="dark"] .pf-catalogue-count strong { color: #f2f5f3 !important; }
+[data-theme="dark"] .pf-catalogue-hero p,
+[data-theme="dark"] .pf-catalogue-count span { color: #b4c1ba !important; }
+[data-theme="dark"] .pageflow-route-books .pf-eyebrow { color: #73cfb4 !important; }
+[data-theme="dark"] .pageflow-route-authors .pf-eyebrow { color: #e19bc3 !important; }
+
+[data-theme="dark"] .pf-catalogue-filters,
+[data-theme="dark"] .pf-author-search {
+  border-color: #3b4e45;
+  background: linear-gradient(145deg,#1b2722,#17201c) !important;
+  box-shadow: 0 14px 34px rgba(0,0,0,.24);
+}
+[data-theme="dark"] .pf-book-card {
+  border-color: #35483f;
+  background: linear-gradient(180deg,#1c2823,#17201c) !important;
+}
+[data-theme="dark"] .pf-book-card:hover { border-color: #5e9b84; }
+[data-theme="dark"] .pf-book-card-body > strong,
+[data-theme="dark"] .pf-book-card-bottom b { color: #edf4f0 !important; }
+[data-theme="dark"] .pf-book-category { color: #82a2ff; }
+[data-theme="dark"] .pf-book-cover-wrap { background: #202c27; }
+[data-theme="dark"] .pf-book-detail-layout {
+  border-color: #3a4d44;
+  background: linear-gradient(145deg,#1c2823,#151e1a) !important;
+}
+[data-theme="dark"] .pf-book-description,
+[data-theme="dark"] .pf-author-bio { color: #aebbb4; }
+
+[data-theme="dark"] .pf-author-card,
+[data-theme="dark"] .pf-author-profile,
+[data-theme="dark"] .pf-author-book {
+  border-color: #4b3e51;
+  background: linear-gradient(145deg,#241f29,#191e20) !important;
+}
+[data-theme="dark"] .pf-author-card:hover,
+[data-theme="dark"] .pf-author-book:hover { border-color: #a56d91; }
+[data-theme="dark"] .pf-author-card strong,
+[data-theme="dark"] .pf-author-book strong { color: #f3edf1 !important; }
+[data-theme="dark"] .pf-author-card img,
+[data-theme="dark"] .pf-author-portrait img { background: #28222d; }
+[data-theme="dark"] .pf-author-card > b { color: #e19bc3; }
+
+[data-theme="dark"] body.pageflow-app.pageflow-route-news .pf-main > header.hero {
+  border-color: #644b47 !important;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(221,150,97,.2), transparent 15rem),
+    linear-gradient(125deg,#3a211f,#242b42) !important;
+  color: #fff !important;
+}
+[data-theme="dark"] .pageflow-route-news .hero h1 { color: #fff4ea !important; }
+[data-theme="dark"] .pageflow-route-news .hero p { color: #d9c2b6 !important; }
+[data-theme="dark"] .pageflow-route-news .container {
+  border-color: #3c4b43 !important;
+  background: linear-gradient(145deg,#18231e,#141c18) !important;
+}
+[data-theme="dark"] .pageflow-route-news .card {
+  border-color: #4a413c !important;
+  background: linear-gradient(145deg,#211e1c,#18211d) !important;
+}
+[data-theme="dark"] .pageflow-route-news .comment {
+  border-left-color: #c77f58 !important;
+  background: #241f1c !important;
+}
+[data-theme="dark"] .pageflow-route-news .reply { background: #1b2c28 !important; }
+
+[data-theme="dark"] body.pageflow-app.pageflow-route-contact .pf-main > header.top {
+  border-color: #35625b !important;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(91,196,172,.18), transparent 14rem),
+    linear-gradient(125deg,#17332d,#222943) !important;
+  color: #fff !important;
+}
+[data-theme="dark"] .pageflow-route-contact .top .brand { color: #eaf7f2 !important; }
+[data-theme="dark"] .pageflow-route-contact .top .home-link {
+  border-color: #5d8f82 !important;
+  background: #326e5f !important;
+  color: #fff !important;
+}
+[data-theme="dark"] .pageflow-route-contact .container {
+  border-color: #3b5047 !important;
+  background: linear-gradient(145deg,#18241f,#141d19) !important;
+}
+[data-theme="dark"] .pageflow-route-contact .card {
+  border-color: #3c5148 !important;
+  background: linear-gradient(145deg,#1c2923,#17201c) !important;
+}
+[data-theme="dark"] .pageflow-route-contact .conversation {
+  border-color: #40564c !important;
+  background: #16231e !important;
+}
+[data-theme="dark"] .pageflow-route-contact .reply { background: #1b322b !important; }
+[data-theme="dark"] body.pageflow-app .pf-home-cta {
+  border-color: #4d5040 !important;
+  background:
+    radial-gradient(circle at 88% 20%,rgba(207,132,78,.18),transparent 14rem),
+    linear-gradient(125deg,#1d2b25,#29231f) !important;
+}
+[data-theme="dark"] .pf-home-cta h2 { color: #f1eadb !important; }
+[data-theme="dark"] .pf-home-cta p { color: #b9c2bb !important; }
+
+@media (max-width: 650px) {
+  .pf-home-cta { grid-template-columns: 1fr; align-items: start; }
+  .pf-home-cta .pf-button { width: 100%; }
+}

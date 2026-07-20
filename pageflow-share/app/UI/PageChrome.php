@@ -82,7 +82,7 @@ final class PageChrome
   } catch (_) {}
 })();
 </script>
-<link rel="stylesheet" href="assets/pageflow.css?v=20260720" data-pageflow-design-system>
+<link rel="stylesheet" href="assets/pageflow.css?v=20260720-3" data-pageflow-design-system>
 <script src="assets/pageflow.js?v=20260720" defer data-pageflow-design-system></script>
 HTML;
         $html = (string) preg_replace('/<\/head>/i', $headAssets . "\n</head>", $html, 1);
