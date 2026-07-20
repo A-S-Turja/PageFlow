@@ -1,0 +1,63 @@
+# Operating-system and editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+/config/local.php
+/config/pageflow.local.php
+/config/secrets.php
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# SQLite databases and sidecars
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-*
+*.db-*
+
+# Backups and database dumps
+/PageFlow-backups/
+/backups/
+*.bak
+*.backup
+*.dump
+*.sql.gz
+*.sqlite.gz
+
+# Runtime-generated files
+*.log
+/logs/
+/tmp/
+/temp/
+/cache/
+/sessions/
+/assets/uploads/
+
+# PHP dependencies and test output
+/vendor/
+composer.phar
+/.phpunit.cache/
+/coverage/
+
+# Future private application storage
+/storage/
